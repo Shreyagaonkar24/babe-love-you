@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For Ganesh ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', system-ui, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(14px);
+      border-radius: 22px;
+      padding: 30px 22px;
+      max-width: 420px;
+      width: 100%;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 18px;
+      color: #ffb3da;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.75;
+      margin-bottom: 18px;
+    }
+
+    .heart {
+      font-size: 2.2rem;
+      animation: beat 1.2s infinite;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+
+    button {
+      background: #ff4d6d;
+      border: none;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    }
+
+    button:hover {
+      background: #ff2f5e;
+    }
+
+    footer {
+      margin-top: 22px;
+      font-size: 0.85rem;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card" id="card">
+    <h1>For Ganesh 💖</h1>
+
+    <p>
+      Ganesh…  
+      nee en life-la romba special.  
+      Solradha vida, feel panradhu adhigam 🤍
+    </p>
+
+    <p>
+      Un silence-la kooda  
+      romba azhagana words irukku.  
+      Adha purinjukka en manasu podhum 🌙
+    </p>
+
+    <p>
+      Unakku ellam sari irukkanum nu illa.  
+      Nee ippadiye irundhale  
+      nee podhum… romba podhum 💫
+    </p>
+
+    <p>
+      Indha ulagathula nee thanniya feel pannina kooda,  
+      engayo oru idathula  
+      unnala oru manasu safe-aa irukku 🌹
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <br>
+
+    <button onclick="moreLove()">Konjam innum ❤️</button>
+
+    <footer>
+      Made with pure feelings 💌
+    </footer>
+  </div>
+
+  <!-- Background Music -->
+  <audio id="bgm" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7c8b0c0a8c.mp3?filename=soft-piano-ambient-11157.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const music = document.getElementById("bgm");
+    document.body.addEventListener("click", () => {
+      music.play();
+    }, { once: true });
+
+    const messages = [
+      "Ganesh, nee siricha indha ulagam konjam light-aa maarudhu 🤍",
+      "Un manasu romba soft… adhaan ellam thaangudhu 🌙",
+      "Nee strong-aa irukkanum nu illa, nee irundhale podhum 💞",
+      "Unakku theriyama kooda, nee yaaro orutharoda sandhosam 🌹",
+      "Nee feel panra ellam sadness-um slow-aa maraiyum 💫"
+    ];
+
+    let i = 0;
+
+    function moreLove() {
+      const p = document.createElement("p");
+      p.textContent = messages[i];
+      p.style.color = "#ffd6e8";
+      document.getElementById("card").insertBefore(p, document.querySelector("footer"));
+      i = (i + 1) % messages.length;
+    }
+  </script>
+</body>
+</html>
